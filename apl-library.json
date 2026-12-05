@@ -1,0 +1,20 @@
+{
+  "name": "assoc_scan",
+  "package": "assoc-scan",
+  "version": "1.0.0",
+  "title": "مكتبة assoc_scan — مكتبة assoc_scan للغة APL للغة APL",
+  "description": "مكتبة assoc_scan للغة APL. كلمات عربية للغة APL تلف حزمة assoc_scan.",
+  "entry": "assoc_scan_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assoc-scan"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assoc_scan"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assoc_scan"
+}
